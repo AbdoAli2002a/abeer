@@ -15,7 +15,7 @@ export const TeacherModal: React.FC<TeacherModalProps> = ({ isOpen, onClose }) =
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       sender: 'ai',
-      text: 'أهلاً بك يا صديقي في أكاديمية المبدع التوليدي! أنا الأستاذ "توليدو"، معلمك الخاص في الذكاء الاصطناعي التوليدي. اسألني عن أي مصطلح أو أداة غامضة (مثل LoRA أو ControlNet أو نبرة كتابة المحتوى) وسأشرحها لك بمثال بسيط جداً!',
+      text: 'أهلاً بك يا صديقي في مصادر حشد المعلومات! أنا الأستاذ "توليدو"، معلمك الخاص في الذكاء الاصطناعي التوليدي. اسألني عن أي مصطلح أو أداة غامضة (مثل LoRA أو ControlNet أو نبرة كتابة المحتوى) وسأشرحها لك بمثال بسيط جداً!',
     },
   ]);
   const [inputQuestion, setInputQuestion] = useState('');

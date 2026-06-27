@@ -27,7 +27,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activeTab, setActiveTab, onOpenT
         </div>
         <div>
           <h1 className="text-lg md:text-xl font-bold text-slate-900 tracking-tight leading-none">
-            أكاديمية المبدع التوليدي
+            مصادر حشد المعلومات
           </h1>
           <span className="text-[11px] font-semibold text-indigo-600 block mt-1">
             GenAI Creative & Prompting Hub

@@ -1,5 +1,5 @@
 {
-  "name": "أكاديمية المبدع التوليدي - GenAI Hub",
+  "name": "مصادر حشد المعلومات",
   "description": "المنصة العربية الشاملة لتعلم الذكاء الاصطناعي التوليدي مع التركيز على إنتاج الصور والمحتوى، مزودة بمحاكيات تفاعلية ومطوّر مطالبات ذكي.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
